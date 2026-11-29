@@ -14,11 +14,11 @@
   var readingOrder = [];
   BOOK.parts.forEach(function(p){ p.chapters.forEach(function(n){ readingOrder.push(n); }); });
   var REF_VIEWS = [
-    { id:'numbers',  badge:'Ref',  title:'Example numbers — an example patient', page:101 },
-    { id:'glossary', badge:'Ref',  title:'Glossary — all 133 terms', page:101 },
-    { id:'icu',      badge:'ICU',  title:'ICU words — quick glossary', page:99 },
-    { id:'learn3d',  badge:'3D',   title:'Learn in 3D — free 3D sites', page:108 },
-    { id:'appendix', badge:'Appx', title:'Appendix — Questions along the way', page:109 }
+    { id:'numbers',  badge:'Ref',  title:'Example numbers — an example patient', page:102 },
+    { id:'glossary', badge:'Ref',  title:'Glossary — all 133 terms', page:102 },
+    { id:'icu',      badge:'ICU',  title:'ICU words — quick glossary', page:100 },
+    { id:'learn3d',  badge:'3D',   title:'Learn in 3D — free 3D sites', page:109 },
+    { id:'appendix', badge:'Appx', title:'Appendix — Questions along the way', page:110 }
   ];
 
   /* ---------- text formatting (book markdown: **bold**, *italic*, URLs) ---------- */
