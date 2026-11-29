@@ -15,7 +15,7 @@
   BOOK.parts.forEach(function(p){ p.chapters.forEach(function(n){ readingOrder.push(n); }); });
   var REF_VIEWS = [
     { id:'numbers',  badge:'Ref',  title:'Example numbers — an example patient', page:90 },
-    { id:'glossary', badge:'Ref',  title:'Glossary — all 110 terms', page:90 },
+    { id:'glossary', badge:'Ref',  title:'Glossary — all 114 terms', page:90 },
     { id:'icu',      badge:'ICU',  title:'ICU words — quick glossary', page:88 },
     { id:'learn3d',  badge:'3D',   title:'Learn in 3D — free 3D sites', page:95 },
     { id:'appendix', badge:'Appx', title:'Appendix — Questions along the way', page:96 }
@@ -128,7 +128,7 @@
       }
       if (p.key === 'part8') {
         html += '<button class="toc-ch" type="button" data-toc-view="numbers"><span class="n">Ref</span><span>Example numbers</span></button>';
-        html += '<button class="toc-ch" type="button" data-toc-view="glossary"><span class="n">Ref</span><span>Glossary — 110 terms</span></button>';
+        html += '<button class="toc-ch" type="button" data-toc-view="glossary"><span class="n">Ref</span><span>Glossary — 114 terms</span></button>';
         html += '<button class="toc-ch" type="button" data-toc-view="learn3d"><span class="n">3D</span><span>Learn in 3D</span></button>';
         html += '<button class="toc-ch" type="button" data-toc-view="appendix"><span class="n">Appx</span><span>Appendix — Questions along the way</span></button>';
       }
@@ -223,7 +223,7 @@
     h += '<p class="body">This is the full book as a website: <strong>44 chapters</strong>, written in plain language from the daily Medical 101 lessons. Read a chapter here, or search the whole book from the box above.</p>';
     h += '<h3 class="sec">Reference pages</h3><div class="ref-cards">';
     h += '<button class="ref-card" type="button" data-open-view="numbers" style="text-align:left;font:inherit;cursor:pointer"><strong>Example numbers</strong><span>An example patient\'s labs — total 212 · LDL 130 · HDL 50 · TG 150 — with what each one means.</span></button>';
-    h += '<button class="ref-card" type="button" data-open-view="glossary" style="text-align:left;font:inherit;cursor:pointer"><strong>Glossary — 110 terms</strong><span>Every medical word in the book, in plain language. Searchable.</span></button>';
+    h += '<button class="ref-card" type="button" data-open-view="glossary" style="text-align:left;font:inherit;cursor:pointer"><strong>Glossary — 114 terms</strong><span>Every medical word in the book, in plain language. Searchable.</span></button>';
     h += '<button class="ref-card" type="button" data-open-view="icu" style="text-align:left;font:inherit;cursor:pointer"><strong>ICU words</strong><span>Monitors, ventilator, lines &amp; tubes, ECMO — the quick glossary for hospital days.</span></button>';
     h += '<button class="ref-card" type="button" data-open-view="learn3d" style="text-align:left;font:inherit;cursor:pointer"><strong>Learn in 3D</strong><span>Free sites for seeing the heart, arteries and anatomy in three dimensions.</span></button>';
     h += '</div>';
@@ -253,7 +253,7 @@
     if (key === 'part8') {
       h += '<h3 class="sec">The reference pages</h3><div class="ref-cards">';
       h += '<button class="ref-card" type="button" data-open-view="numbers" style="text-align:left;font:inherit;cursor:pointer"><strong>Example numbers</strong><span>An example patient\'s labs, with what each one means.</span></button>';
-      h += '<button class="ref-card" type="button" data-open-view="glossary" style="text-align:left;font:inherit;cursor:pointer"><strong>Glossary — 110 terms</strong><span>All the book\u2019s words in one place.</span></button>';
+      h += '<button class="ref-card" type="button" data-open-view="glossary" style="text-align:left;font:inherit;cursor:pointer"><strong>Glossary — 114 terms</strong><span>All the book\u2019s words in one place.</span></button>';
       h += '<button class="ref-card" type="button" data-open-view="learn3d" style="text-align:left;font:inherit;cursor:pointer"><strong>Learn in 3D</strong><span>Free 3D anatomy sites.</span></button>';
       h += '<button class="ref-card" type="button" data-open-view="appendix" style="text-align:left;font:inherit;cursor:pointer"><strong>Appendix</strong><span>Questions along the way, answered.</span></button>';
       h += '</div>';
@@ -364,7 +364,7 @@
   }
 
   function renderGlossary(){
-    var h = '<h2 class="ch-title">Glossary — all 110 terms</h2>';
+    var h = '<h2 class="ch-title">Glossary — all 114 terms</h2>';
     h += '<p class="body">Every medical word in the book, in plain language. Type to filter — or use the book search above, which looks here too.</p>';
     h += '<div class="gloss-tools"><input id="glossFilter" type="search" placeholder="Filter terms — e.g. plaque, statin, systolic…" aria-label="Filter glossary terms"><span class="gloss-count" id="glossCount">' + BOOK.glossary.length + ' terms</span></div>';
     h += '<dl class="gloss-grid" id="glossGrid">';
@@ -516,7 +516,7 @@
   window.addEventListener('scroll', updateReadProgress, { passive:true });
 
   /* ---------- breadcrumbs ---------- */
-  var REF_TITLES = { numbers:'Example numbers', glossary:'Glossary — all 110 terms', icu:'ICU words — quick glossary', learn3d:'Learn in 3D', appendix:'Appendix — Questions along the way' };
+  var REF_TITLES = { numbers:'Example numbers', glossary:'Glossary — all 114 terms', icu:'ICU words — quick glossary', learn3d:'Learn in 3D', appendix:'Appendix — Questions along the way' };
   var REF_PART = { numbers:'part8', glossary:'part8', icu:'part7', learn3d:'part8', appendix:'part8' };
   function partLabel(p){ return 'Part ' + (BOOK.parts.indexOf(p) + 1) + ' — ' + p.title.replace(/^Part \d+ — /, ''); }
   function renderCrumbs(){
