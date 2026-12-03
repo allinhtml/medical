@@ -14,11 +14,11 @@
   var readingOrder = [];
   BOOK.parts.forEach(function(p){ p.chapters.forEach(function(n){ readingOrder.push(n); }); });
   var REF_VIEWS = [
-    { id:'numbers',  badge:'Ref',  title:'Example numbers — an example patient', page:105 },
-    { id:'glossary', badge:'Ref',  title:'Glossary — all 133 terms', page:105 },
-    { id:'icu',      badge:'ICU',  title:'ICU words — quick glossary', page:103 },
-    { id:'learn3d',  badge:'3D',   title:'Learn in 3D — free 3D sites', page:112 },
-    { id:'appendix', badge:'Appx', title:'Appendix — Questions along the way', page:113 }
+    { id:'numbers',  badge:'Ref',  title:'Example numbers — an example patient', page:111 },
+    { id:'glossary', badge:'Ref',  title:'Glossary — all 133 terms', page:111 },
+    { id:'icu',      badge:'ICU',  title:'ICU words — quick glossary', page:109 },
+    { id:'learn3d',  badge:'3D',   title:'Learn in 3D — free 3D sites', page:118 },
+    { id:'appendix', badge:'Appx', title:'Appendix — Questions along the way', page:119 }
   ];
 
   /* ---------- text formatting (book markdown: **bold**, *italic*, URLs) ---------- */
@@ -220,7 +220,7 @@
   /* ---------- views ---------- */
   function renderHome(){
     var h = '<h2 class="ch-title">Welcome — where do you want to start?</h2>';
-    h += '<p class="body">This is the full book as a website: <strong>46 chapters</strong>, written in plain language from the daily Medical 101 lessons. Read a chapter here, or search the whole book from the box above.</p>';
+    h += '<p class="body">This is the full book as a website: <strong>48 chapters</strong>, written in plain language from the daily Medical 101 lessons. Read a chapter here, or search the whole book from the box above.</p>';
     h += '<h3 class="sec">Reference pages</h3><div class="ref-cards">';
     h += '<button class="ref-card" type="button" data-open-view="numbers" style="text-align:left;font:inherit;cursor:pointer"><strong>Example numbers</strong><span>An example patient\'s labs — total 212 · LDL 130 · HDL 50 · TG 150 — with what each one means.</span></button>';
     h += '<button class="ref-card" type="button" data-open-view="glossary" style="text-align:left;font:inherit;cursor:pointer"><strong>Glossary — 133 terms</strong><span>Every medical word in the book, in plain language. Searchable.</span></button>';
@@ -777,7 +777,7 @@
           g.querySelectorAll('.ch-row').forEach(function(r){ if (r.style.display !== 'none') any = true; });
           g.style.display = any ? '' : 'none';
         });
-        if (count) count.textContent = q ? (visible + (visible === 1 ? ' match' : ' matches')) : '46 chapters · 5 reference pages';
+        if (count) count.textContent = q ? (visible + (visible === 1 ? ' match' : ' matches')) : '48 chapters · 5 reference pages';
         if (empty) empty.classList.toggle('show', visible === 0);
       });
     }
