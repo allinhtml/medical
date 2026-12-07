@@ -14,11 +14,11 @@
   var readingOrder = [];
   BOOK.parts.forEach(function(p){ p.chapters.forEach(function(n){ readingOrder.push(n); }); });
   var REF_VIEWS = [
-    { id:'numbers',  badge:'Ref',  title:'Example numbers — an example patient', page:118 },
-    { id:'glossary', badge:'Ref',  title:'Glossary — all 133 terms', page:118 },
-    { id:'icu',      badge:'ICU',  title:'ICU words — quick glossary', page:116 },
-    { id:'learn3d',  badge:'3D',   title:'Learn in 3D — free 3D sites', page:125 },
-    { id:'appendix', badge:'Appx', title:'Appendix — Questions along the way', page:126 }
+    { id:'numbers',  badge:'Ref',  title:'Example numbers — an example patient', page:121 },
+    { id:'glossary', badge:'Ref',  title:'Glossary — all 133 terms', page:121 },
+    { id:'icu',      badge:'ICU',  title:'ICU words — quick glossary', page:119 },
+    { id:'learn3d',  badge:'3D',   title:'Learn in 3D — free 3D sites', page:128 },
+    { id:'appendix', badge:'Appx', title:'Appendix — Questions along the way', page:129 }
   ];
 
   /* ---------- text formatting (book markdown: **bold**, *italic*, URLs) ---------- */
@@ -220,7 +220,7 @@
   /* ---------- views ---------- */
   function renderHome(){
     var h = '<h2 class="ch-title">Welcome — where do you want to start?</h2>';
-    h += '<p class="body">This is the full book as a website: <strong>51 chapters</strong>, written in plain language from the daily Medical 101 lessons. Read a chapter here, or search the whole book from the box above.</p>';
+    h += '<p class="body">This is the full book as a website: <strong>52 chapters</strong>, written in plain language from the daily Medical 101 lessons. Read a chapter here, or search the whole book from the box above.</p>';
     h += '<h3 class="sec">Reference pages</h3><div class="ref-cards">';
     h += '<button class="ref-card" type="button" data-open-view="numbers" style="text-align:left;font:inherit;cursor:pointer"><strong>Example numbers</strong><span>An example patient\'s labs — total 212 · LDL 130 · HDL 50 · TG 150 — with what each one means.</span></button>';
     h += '<button class="ref-card" type="button" data-open-view="glossary" style="text-align:left;font:inherit;cursor:pointer"><strong>Glossary — 133 terms</strong><span>Every medical word in the book, in plain language. Searchable.</span></button>';
@@ -358,7 +358,7 @@
       n.notes.forEach(function(t){ h += '<li>' + fmt(t) + '</li>'; });
       h += '</ul>';
     }
-    h += '<div style="margin-top:14px">' + inBookBtn(118, 'Your numbers in the printed book — page 118') + '</div>';
+    h += '<div style="margin-top:14px">' + inBookBtn(121, 'Your numbers in the printed book — page 121') + '</div>';
     if (state.highlight) h = highlight(h, state.highlight);
     return h;
   }
@@ -372,7 +372,7 @@
       h += '<div class="gloss-item" data-term="' + esc((g[0] + ' ' + g[1]).toLowerCase()) + '"><dt>' + fmt(g[0]) + '</dt><dd>' + fmt(g[1]) + '</dd></div>';
     });
     h += '</dl>';
-    h += '<div style="margin-top:14px">' + inBookBtn(118, 'Glossary in the printed book — page 118') + '</div>';
+    h += '<div style="margin-top:14px">' + inBookBtn(121, 'Glossary in the printed book — page 121') + '</div>';
     return h;
   }
   function wireGlossary(){
@@ -402,7 +402,7 @@
       t.rows.forEach(function(r){ h += '<tr><td style="white-space:nowrap">' + fmt(r[0]) + '</td><td>' + fmt(r[1]) + '</td></tr>'; });
       h += '</tbody></table></div>';
     });
-    h += '<div style="margin-top:14px">' + inBookBtn(116, 'ICU glossary in the printed book — page 116') + '</div>';
+    h += '<div style="margin-top:14px">' + inBookBtn(119, 'ICU glossary in the printed book — page 119') + '</div>';
     if (state.highlight) h = highlight(h, state.highlight);
     return h;
   }
@@ -415,7 +415,7 @@
       h += '<a class="ref-card" href="' + esc(x[1]) + '" target="_blank" rel="noopener"><strong>' + esc(x[0]) + ' ↗</strong><span>' + fmt(x[2]) + '</span></a>';
     });
     h += '</div>';
-    h += '<div style="margin-top:14px">' + inBookBtn(125, 'Learn in 3D in the printed book — page 125') + '</div>';
+    h += '<div style="margin-top:14px">' + inBookBtn(128, 'Learn in 3D in the printed book — page 128') + '</div>';
     return h;
   }
 
@@ -429,7 +429,7 @@
       (a.bullets || []).forEach(function(b){ h += '<li>' + fmt(b) + '</li>'; });
       h += '</ul></div>';
     });
-    h += '<div style="margin-top:14px">' + inBookBtn(126, 'Appendix in the printed book — page 126') + '</div>';
+    h += '<div style="margin-top:14px">' + inBookBtn(129, 'Appendix in the printed book — page 129') + '</div>';
     if (state.highlight) h = highlight(h, state.highlight);
     return h;
   }
@@ -777,7 +777,7 @@
           g.querySelectorAll('.ch-row').forEach(function(r){ if (r.style.display !== 'none') any = true; });
           g.style.display = any ? '' : 'none';
         });
-        if (count) count.textContent = q ? (visible + (visible === 1 ? ' match' : ' matches')) : '51 chapters · 5 reference pages';
+        if (count) count.textContent = q ? (visible + (visible === 1 ? ' match' : ' matches')) : '52 chapters · 5 reference pages';
         if (empty) empty.classList.toggle('show', visible === 0);
       });
     }
